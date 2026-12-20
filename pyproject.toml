@@ -10,7 +10,7 @@ readme = "README.md"
 license = { file = "LICENSE" }
 requires-python = ">=3.10"
 authors = [
-  { name = "OpenMaintainers", email = "maintainers@openmaintainers.org" }
+  { name = "Brandon Himpfen", email = "brandon@inboxshield.ca" }
 ]
 keywords = ["open-source", "maintainers", "health-score", "governance", "metrics"]
 classifiers = [
