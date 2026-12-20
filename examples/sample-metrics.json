@@ -1,0 +1,33 @@
+{
+  "repository": "openmaintainers/example-repo",
+  "maintenance": {
+    "days_since_last_commit": 6,
+    "bus_factor": 3,
+    "issue_response_median_days": 2.5
+  },
+  "community": {
+    "has_code_of_conduct": true,
+    "has_contributing": true,
+    "has_governance": true,
+    "contributors_last_year": 8
+  },
+  "documentation": {
+    "has_readme": true,
+    "has_license": true,
+    "has_changelog": true,
+    "has_docs_dir": true,
+    "has_examples_dir": true
+  },
+  "security": {
+    "has_security_policy": true,
+    "has_ci": true,
+    "has_dependabot_or_renovate": true,
+    "has_lockfile": false
+  },
+  "sustainability": {
+    "has_releases": true,
+    "has_issue_templates": true,
+    "has_pr_template": true,
+    "has_funding": false
+  }
+}

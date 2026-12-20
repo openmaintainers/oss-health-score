@@ -1,0 +1,55 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://github.com/openmaintainers/oss-health-score/schemas/metrics.schema.json",
+  "title": "OSS Health Score Metrics",
+  "type": "object",
+  "required": ["repository"],
+  "properties": {
+    "repository": { "type": "string" },
+    "maintenance": {
+      "type": "object",
+      "properties": {
+        "days_since_last_commit": { "type": ["integer", "null"], "minimum": 0 },
+        "bus_factor": { "type": "integer", "minimum": 1 },
+        "issue_response_median_days": { "type": ["number", "null"], "minimum": 0 }
+      }
+    },
+    "community": {
+      "type": "object",
+      "properties": {
+        "has_code_of_conduct": { "type": "boolean" },
+        "has_contributing": { "type": "boolean" },
+        "has_governance": { "type": "boolean" },
+        "contributors_last_year": { "type": "integer", "minimum": 0 }
+      }
+    },
+    "documentation": {
+      "type": "object",
+      "properties": {
+        "has_readme": { "type": "boolean" },
+        "has_license": { "type": "boolean" },
+        "has_changelog": { "type": "boolean" },
+        "has_docs_dir": { "type": "boolean" },
+        "has_examples_dir": { "type": "boolean" }
+      }
+    },
+    "security": {
+      "type": "object",
+      "properties": {
+        "has_security_policy": { "type": "boolean" },
+        "has_ci": { "type": "boolean" },
+        "has_dependabot_or_renovate": { "type": "boolean" },
+        "has_lockfile": { "type": "boolean" }
+      }
+    },
+    "sustainability": {
+      "type": "object",
+      "properties": {
+        "has_releases": { "type": "boolean" },
+        "has_issue_templates": { "type": "boolean" },
+        "has_pr_template": { "type": "boolean" },
+        "has_funding": { "type": "boolean" }
+      }
+    }
+  }
+}

@@ -1,0 +1,33 @@
+[build-system]
+requires = ["setuptools>=68"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "oss-health-score"
+version = "0.1.0"
+description = "Deterministic repository health scoring model for open-source maintainers."
+readme = "README.md"
+license = { file = "LICENSE" }
+requires-python = ">=3.10"
+authors = [
+  { name = "OpenMaintainers", email = "maintainers@openmaintainers.org" }
+]
+keywords = ["open-source", "maintainers", "health-score", "governance", "metrics"]
+classifiers = [
+  "Development Status :: 3 - Alpha",
+  "Intended Audience :: Developers",
+  "License :: OSI Approved :: MIT License",
+  "Programming Language :: Python :: 3",
+  "Topic :: Software Development :: Quality Assurance",
+]
+
+[project.scripts]
+oss-health-score = "oss_health_score.cli:main"
+
+[project.urls]
+Homepage = "https://github.com/openmaintainers/oss-health-score"
+Repository = "https://github.com/openmaintainers/oss-health-score"
+Issues = "https://github.com/openmaintainers/oss-health-score/issues"
+
+[tool.setuptools.packages.find]
+where = ["src"]
